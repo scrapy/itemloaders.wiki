@@ -1,1 +1,1 @@
-Follow a procedure similar to [that of Scrapy](https://github.com/scrapy/scrapy/wiki/Scrapy-release-procedure) where it makes sense (e.g. no Twitter announcement).
+Follow a procedure similar to [that of Scrapy](https://github.com/scrapy/scrapy/wiki/Scrapy-release-procedure) where it makes sense (e.g. no version branches for now, no Twitter announcement).
